@@ -1,21 +1,22 @@
-const { defineConfig } = require('eslint/config');
+import js from '@eslint/js';
+import globals from 'globals';
 
-module.exports = defineConfig([
+export default [
   {
     files: ['**/*.js'],
     languageOptions: {
-      globals: {
-  require: 'readonly',
-  module: 'readonly',
-  process: 'readonly',
-  console: 'readonly',
-  __dirname: 'readonly',
-  __filename: 'readonly',
-  },
+      ecmaVersion: 'latest',
+      sourceType: 'module',
+      globals: globals.node,
     },
     rules: {
-      'no-unused-vars': 'warn',
-      'no-undef': 'error',
+      ...js.configs.recommended.rules,
+      'no-unused-vars': [
+        'warn',
+        {
+          argsIgnorePattern: '^_',
+        },
+      ],
     },
   },
-]);
+];
