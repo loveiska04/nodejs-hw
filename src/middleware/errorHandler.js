@@ -1,7 +1,5 @@
 
-import createHttpError from 'http-errors';
-
-const { HttpError } = createHttpError;
+import { HttpError } from 'http-errors';
 
 export const errorHandler = (err, req, res, next) => {
   if (res.headersSent) {
