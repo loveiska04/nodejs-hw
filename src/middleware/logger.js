@@ -1,10 +1,8 @@
 
 import pino from 'pino-http';
 
-const logger = pino({
+export const logger = pino({
   transport: {
     target: 'pino-pretty',
   },
 });
-
-export default logger;
