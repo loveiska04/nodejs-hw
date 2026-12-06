@@ -1,0 +1,18 @@
+
+[
+  {
+    "title": "Complete Node.js homework",
+    "content": "Finish MongoDB integration and CRUD operations",
+    "tag": "Work"
+  },
+  {
+    "title": "Buy groceries",
+    "content": "Milk, bread, eggs and fruit",
+    "tag": "Shopping"
+  },
+  {
+    "title": "Project ideas",
+    "content": "Explore new ideas for a personal project",
+    "tag": "Ideas"
+  }
+]
